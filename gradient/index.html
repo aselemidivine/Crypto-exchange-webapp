@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="/assets/fav.png" />
+
+    <!-- STYLESHEET STYLE.CSS -->
+    <link rel="stylesheet" crossorigin href="/style.css" />
+
+    <!-- JAVASCRIPT SCRIPT.JS -->
+    <script src="/script.js" defer></script>
+
+    <title>Gradient</title>
+  </head>
+
+  <body>
+    <video class="background" autoplay muted loop playsinline>
+      <source src="https://gradient.trade/background.webm" type="video/webm" />
+    </video>
+
+    <main class="main--container">
+      <!-- HEADER COMPONENT -->
+      <header class="header">
+        <img class="logo" src="./assets/logo.png" alt="Logo" />
+
+        <!-- NAVIGATION -->
+        <nav class="nav--bar">
+          <a href="#home" class="nav--link">HOME</a>
+          <a href="./pages/orders/index.html" class="nav--link">MY ORDERS</a>
+          <a href="./pages/pools/index.html" class="nav--link">POOLS</a>
+          <a href="#contact" class="nav--link">$GRAY</a>
+        </nav>
+
+        <button class="nav--btn" id="open-connect">
+          CONNECT WALLET
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="size-6 icon"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25"
+            />
+          </svg>
+        </button>
+      </header>
+
+      <!-- MAIN CONTAINER -->
+      <section class="content--container">
+        <div class="left--content">
+          <div class="content--top">
+            <div class="top--tab">
+              <span class="tab active">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6 icon"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M9.568 3H5.25A2.25 2.25 0 0 0 3 5.25v4.318c0 .597.237 1.17.659 1.591l9.581 9.581c.699.699 1.78.872 2.607.33a18.095 18.095 0 0 0 5.223-5.223c.542-.827.369-1.908-.33-2.607L11.16 3.66A2.25 2.25 0 0 0 9.568 3Z"
+                  />
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M6 6h.008v.008H6V6Z"
+                  />
+                </svg>
+
+                Market
+              </span>
+              <span class="tab">Custom</span>
+            </div>
+
+            <span class="top--info">
+              <span class="dot">&nbsp;</span>
+              Instant trade available
+            </span>
+          </div>
+
+          <div class="left--content-body">
+            <figure class="body--figure sell">
+              <div class="figure--info">
+                <span class="info--text">You sell</span>
+                <input class="info--digit" placeholder="0" id="sell-input" />
+                <span class="info--amount">$0</span>
+              </div>
+
+              <div class="figure--option">
+                <span class="option--figure" id="open-token">
+                  <img src="/assets/ethereum.png" class="img" alt="eth" />
+                  ETH
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke-width="1.5"
+                    stroke="currentColor"
+                    class="size-6 icon"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="m19.5 8.25-7.5 7.5-7.5-7.5"
+                    />
+                  </svg>
+                </span>
+                <span class="option--wallet">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke-width="1.5"
+                    stroke="currentColor"
+                    class="size-6 icon"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M21 12a2.25 2.25 0 0 0-2.25-2.25H15a3 3 0 1 1-6 0H5.25A2.25 2.25 0 0 0 3 12m18 0v6a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 18v-6m18 0V9M3 12V9m18 0a2.25 2.25 0 0 0-2.25-2.25H5.25A2.25 2.25 0 0 0 3 9m18 0V6a2.25 2.25 0 0 0-2.25-2.25H5.25A2.25 2.25 0 0 0 3 6v3"
+                    />
+                  </svg>
+                  0
+                </span>
+              </div>
+            </figure>
+
+            <span class="body--tranfer">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="size-6"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M3 7.5 7.5 3m0 0L12 7.5M7.5 3v13.5m13.5 0L16.5 21m0 0L12 16.5m4.5 4.5V7.5"
+                />
+              </svg>
+            </span>
+
+            <figure class="body--figure">
+              <div class="figure--info">
+                <span class="info--digit" id="buy-output">0</span>
+                <span class="info--amount">$0</span>
+              </div>
+
+              <div class="figure--option">
+                <button class="option--figure buy selected" id="open-select">
+                  <span>Select</span>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke-width="1.5"
+                    stroke="currentColor"
+                    class="size-6 icon"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="m19.5 8.25-7.5 7.5-7.5-7.5"
+                    />
+                  </svg>
+                </button>
+                <span class="option--wallet">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke-width="1.5"
+                    stroke="currentColor"
+                    class="size-6 icon"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M21 12a2.25 2.25 0 0 0-2.25-2.25H15a3 3 0 1 1-6 0H5.25A2.25 2.25 0 0 0 3 12m18 0v6a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 18v-6m18 0V9M3 12V9m18 0a2.25 2.25 0 0 0-2.25-2.25H5.25A2.25 2.25 0 0 0 3 9m18 0V6a2.25 2.25 0 0 0-2.25-2.25H5.25A2.25 2.25 0 0 0 3 6v3"
+                    />
+                  </svg>
+                  0
+                </span>
+              </div>
+            </figure>
+          </div>
+
+          <button class="body--btn" id="open-connect">Connect Wallet</button>
+
+          <!-- ORDER FULFILLMENT -->
+          <div class="content--fulfillment">
+            <span class="top--info">Order Fulfullment</span>
+
+            <div class="content--stepper">
+              <div class="step">
+                <span class="step--icon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke-width="1.5"
+                    stroke="currentColor"
+                    class="size-6"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="m4.5 12.75 6 6 9-13.5"
+                    />
+                  </svg>
+                </span>
+
+                <span class="sub-title">Step 1</span>
+                <span class="title">Flash Layer</span>
+                <span class="value">75%</span>
+              </div>
+              <div class="step">
+                <span class="step--icon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke-width="1.5"
+                    stroke="currentColor"
+                    class="size-6"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="m4.5 12.75 6 6 9-13.5"
+                    />
+                  </svg>
+                </span>
+
+                <span class="sub-title">Step 2</span>
+                <span class="title">Matching Layer</span>
+                <span class="value">25%</span>
+              </div>
+              <div class="step">
+                <span class="step--icon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke-width="1.5"
+                    stroke="currentColor"
+                    class="size-6"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z"
+                    />
+                  </svg>
+                </span>
+
+                <span class="sub-title">Step 3</span>
+                <span class="title">You</span>
+                <span class="value">Completed</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- OVERLAY -->
+    <div class="overlay none">&nbsp;</div>
+
+    <!-- MODAL (CONNECT)-->
+    <div class="modal connect modal--connect none" id="connect">
+      <div class="top--section">
+        <div class="dots">
+          <div class="dot dot-one">&nbsp;</div>
+          <div class="dot dot-two">&nbsp;</div>
+          <div class="dot dot-three">&nbsp;</div>
+        </div>
+
+        <span class="title">
+          <img src="/assets/metamask.png" alt="metamask" class="img" />
+          metamask
+        </span>
+      </div>
+
+      <div class="connect--app">
+        <span>
+          <img src="/assets/fav.png" alt="fav" class="img" />
+        </span>
+
+        <p>gradient.trade</p>
+      </div>
+
+      <div class="connect--body">
+        <div class="top">
+          <h4>connect with metamask</h4>
+          <p>select the account to use on this site</p>
+        </div>
+
+        <div class="bottom">
+          <input type="checkbox" id="selected-acct" />
+
+          <span class="info">
+            <img src="/assets/avatar.png" alt="" />
+            <span>
+              <p class="title">Account 1</p>
+            </span>
+          </span>
+        </div>
+      </div>
+
+      <div class="connect--actions">
+        <button class="btn--cancel">Cancel</button>
+        <button class="btn--connect">Connect</button>
+      </div>
+    </div>
+
+    <!-- MODAL (SELECT)-->
+    <div class="modal modal--select none" id="select-sell">
+      <div class="top--section">
+        Select a Token
+
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="size-6 icon"
+          id="close-token"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M6 18 18 6M6 6l12 12"
+          />
+        </svg>
+      </div>
+
+      <div class="select--input">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="size-6 icon"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z"
+          />
+        </svg>
+
+        <input type="text" class="input" />
+      </div>
+
+      <!-- TOKENS CARD -->
+      <div class="order--card" id="token-card">
+        <span class="order--img">
+          <img src="/assets/ethereum.png" alt="" class="img" />
+        </span>
+
+        <div class="order--info">
+          <div class="order--title">
+            <span class="main">Ethereum</span>
+          </div>
+
+          <span class="order--text">ETH</span>
+        </div>
+      </div>
+      <div class="order--card" id="token-card">
+        <span class="order--img">
+          <img src="/assets/usdc.png" alt="" class="img" />
+        </span>
+
+        <div class="order--info">
+          <div class="order--title">
+            <span class="main">USDC</span>
+          </div>
+
+          <span class="order--text">USDC</span>
+        </div>
+      </div>
+      <div class="order--card" id="token-card">
+        <span class="order--img">
+          <img src="/assets/usdt.png" alt="" class="img" />
+        </span>
+
+        <div class="order--info">
+          <div class="order--title">
+            <span class="main">Tether</span>
+          </div>
+
+          <span class="order--text">USDT</span>
+        </div>
+      </div>
+      <div class="order--card" id="token-card">
+        <span class="order--img">
+          <img src="/assets/wbtc.png" alt="" class="img" />
+        </span>
+
+        <div class="order--info">
+          <div class="order--title">
+            <span class="main">Wrapped Bitcoin</span>
+          </div>
+
+          <span class="order--text">WBTC</span>
+        </div>
+      </div>
+      <div class="order--card" id="token-card">
+        <span class="order--img">
+          <img src="/assets/weth.png" alt="" class="img" />
+        </span>
+
+        <div class="order--info">
+          <div class="order--title">
+            <span class="main">Wrapped Ether</span>
+          </div>
+
+          <span class="order--text">WETH</span>
+        </div>
+        <!-- <div class="order--info">
+          <div class="order--title">
+            <span class="main">Ethena USDe</span>
+          </div>
+
+          <span class="order--text">USDe</span>
+        </div> -->
+      </div>
+    </div>
+
+    <!-- MODAL (SELECT GRAY TOKEN) -->
+    <div class="modal modal--select none" id="select-buy">
+      <div class="top--section">
+        Select Token
+
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="size-6 icon"
+          id="close-select"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M6 18 18 6M6 6l12 12"
+          />
+        </svg>
+      </div>
+
+      <div class="select--input">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="size-6 icon"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z"
+          />
+        </svg>
+
+        <input type="text" class="input" />
+      </div>
+
+      <div class="order--card">
+        <span class="order--img">
+          <img src="/assets/fav.png" alt="" class="img" />
+        </span>
+
+        <div class="order--info">
+          <div class="order--title">
+            <span class="main">GRAY</span>
+          </div>
+        </div>
+
+        <button class="select--btn">Select</button>
+      </div>
+    </div>
+
+    <!-- Metamask modal -->
+    <div class="modal connect modal--swap none">
+      <div class="top--section">
+        <div class="dots">
+          <div class="dot dot-one">&nbsp;</div>
+          <div class="dot dot-two">&nbsp;</div>
+          <div class="dot dot-three">&nbsp;</div>
+        </div>
+
+        <span class="title">
+          <img src="/assets/metamask.png" alt="metamask" class="img" />
+          metamask
+        </span>
+      </div>
+
+      <div class="connect--app">
+        <span>
+          <img src="/assets/fav.png" alt="fav" class="img" />
+        </span>
+
+        <p>gradient.trade</p>
+      </div>
+
+      <div class="connect--body">
+        <div class="top">
+          <h4 id="modal-sell-amount">2 ETH</h4>
+          <p id="modal-sell-dollar">$4476.67</p>
+        </div>
+
+        <div class="bottom">
+          <span class="info">
+            <img src="/assets/avatar.png" alt="" />
+            <span>
+              <p class="title">Account 1</p>
+            </span>
+          </span>
+        </div>
+      </div>
+
+      <div class="connect--details">
+        <div class="detail--info">
+          <div class="item">
+            <span class="title">Estimated Gas fee</span>
+            <span class="special-value">0.0000674 ETH</span>
+          </div>
+
+          <div class="item">
+            <span class="special-subtitle">Likely in &#x2039; 30 seconds</span>
+            <span class="value"
+              >Max fee
+              <p>0.0000108Eth</p></span
+            >
+          </div>
+        </div>
+
+        <div class="detail--info">
+          <div class="item">
+            <span class="title">Total</span>
+            <span class="value">0.0000674 ETH</span>
+          </div>
+
+          <div class="item">
+            <span></span>
+            <span class="value"
+              >Max fee
+              <p>0.0000108Eth</p></span
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="connect--actions">
+        <button class="btn--reject">Reject</button>
+        <button class="btn--accept">Confirm</button>
+      </div>
+    </div>
+  </body>
+</html>

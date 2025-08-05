@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="/assets/fav.png" />
+
+    <!-- STYLESHEET STYLE.CSS -->
+    <link rel="stylesheet" crossorigin href="/style.css" />
+
+    <!-- JAVASCRIPT SCRIPT.JS -->
+    <script src="/js/index.js" defer></script>
+
+    <title>Gradient</title>
+  </head>
+
+  <body>
+    <video class="background" autoplay muted loop playsinline>
+      <source src="https://gradient.trade/background.webm" type="video/webm" />
+    </video>
+
+    <main class="main--container">
+      <!-- HEADER COMPONENT -->
+      <header class="header">
+        <img class="logo" src="/assets/logo.png" alt="Logo" />
+
+        <!-- NAVIGATION -->
+        <nav class="nav--bar">
+          <a href="/index.html" class="nav--link">HOME</a>
+          <a href="/pages/orders/index.html" class="nav--link">MY ORDERS</a>
+          <a href="" class="nav--link">POOLS</a>
+          <a href="#contact" class="nav--link">$GRAY</a>
+        </nav>
+
+        <button class="nav--btn" id="open-connect-pools">
+          CONNECT WALLET
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="size-6 icon"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25"
+            />
+          </svg>
+        </button>
+      </header>
+
+
+      <!-- POOL CONTAINER -->
+      <div class="pool--container">
+        <div class="container-position">
+            <h4 class="heading">Your Position</h4>
+
+            <div class="position--box">
+                <div class="icon--box">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 icon">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a2.25 2.25 0 0 0-2.25-2.25H15a3 3 0 1 1-6 0H5.25A2.25 2.25 0 0 0 3 12m18 0v6a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 18v-6m18 0V9M3 12V9m18 0a2.25 2.25 0 0 0-2.25-2.25H5.25A2.25 2.25 0 0 0 3 9m18 0V6a2.25 2.25 0 0 0-2.25-2.25H5.25A2.25 2.25 0 0 0 3 6v3" />
+                    </svg>
+                </div>
+
+                <p class="title" id="wallet-status">Connect your wallet</p>
+                <p class="text">To view your positions and rewards you must connect your wallet.</p>
+
+                <div class="actions">
+                    <button class="dark">New position</button>
+                    <button class="bright" id="open-connect-pools">Connect Wallet</button>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="container-pools">
+            <h4 class="heading">Top pools by TVL</h4>
+
+            <div class="pools--box">
+                <div class="pool-card">
+                    <img src="../../assets/fav.png" alt="pool img" class="img">
+                    <div class="card-details">
+                        <span class="details">
+                            <p class="title">GRAY / ETH</p>
+                            <span class="value">0.00% APR</span>
+                        </span>
+
+                        <span class="insights">
+                            <span class="insight-box">v2</span>
+                            <span class="insight-box">0.3%</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="pool-card">
+                    <img src="../../assets/wbtc-usdc.png" alt="pool img" class="img">
+                    <div class="card-details">
+                        <span class="details">
+                            <p class="title">WBTC / USDC</p>
+                            <span class="value">27.15% APR</span>
+                        </span>
+
+                        <span class="insights">
+                            <span class="insight-box">v3</span>
+                            <span class="insight-box">0.3%</span>
+                        </span>
+                    </div>
+                </div>
+                
+                <div class="pool-card">
+                    <img src="../../assets/eth-usdt.png" alt="pool img" class="img">
+                    <div class="card-details">
+                        <span class="details">
+                            <p class="title">WBTC / USDT</p>
+                            <span class="value">18.94% APR</span>
+                        </span>
+
+                        <span class="insights">
+                            <span class="insight-box">v3</span>
+                            <span class="insight-box">0.05%</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="pool-card">
+                    <img src="../../assets/eth-usdc.png" alt="pool img" class="img">
+                    <div class="card-details">
+                        <span class="details">
+                            <p class="title">ETH / USDC</p>
+                            <span class="value">10.15% APR</span>
+                        </span>
+
+                        <span class="insights">
+                            <span class="insight-box">v4</span>
+                            <span class="insight-box">0.013%</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="pool-card">
+                    <img src="../../assets/usdc-eth.png" alt="pool img" class="img">
+                    <div class="card-details">
+                        <span class="details">
+                            <p class="title">USDC / ETH</p>
+                            <span class="value">21.1% APR</span>
+                        </span>
+
+                        <span class="insights">
+                            <span class="insight-box">v3</span>
+                            <span class="insight-box">0.002%</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="pool-card">
+                    <img src="../../assets/eth-usdt.png" alt="pool img" class="img">
+                    <div class="card-details">
+                        <span class="details">
+                            <p class="title">ETH / USDT</p>
+                            <span class="value">10% APR</span>
+                        </span>
+
+                        <span class="insights">
+                            <span class="insight-box">v5</span>
+                            <span class="insight-box">0.03%</span>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </div>
+
+    </main>
+
+    <!-- OVERLAY -->
+    <div class="overlay none">&nbsp;</div>
+
+    <!-- MODAL (CONNECT)-->
+    <div class="modal connect modal--connect none" id="connect">
+      <div class="top--section">
+        <div class="dots">
+          <div class="dot dot-one">&nbsp;</div>
+          <div class="dot dot-two">&nbsp;</div>
+          <div class="dot dot-three">&nbsp;</div>
+        </div>
+
+        <span class="title">
+          <img src="/assets/metamask.png" alt="metamask" class="img" />
+          metamask
+        </span>
+      </div>
+
+      <div class="connect--app">
+        <span>
+          <img src="/assets/fav.png" alt="fav" class="img" />
+        </span>
+
+        <p>gradient.trade</p>
+      </div>
+
+      <div class="connect--body">
+        <div class="top">
+          <h4>connect with metamask</h4>
+          <p>select the account to use on this site</p>
+        </div>
+
+        <div class="bottom">
+          <input type="checkbox" id="selected-acct" />
+
+          <span class="info">
+            <img src="/assets/avatar.png" alt="" />
+            <span>
+              <p class="title">Account 1</p>
+            </span>
+          </span>
+        </div>
+      </div>
+
+      <div class="connect--actions">
+        <button class="btn--cancel">Cancel</button>
+        <button class="btn--connect">Connect</button>
+      </div>
+    </div>
+
+    <!-- MODAL (SELECT)-->
+    <div class="modal modal--select none" id="select-buy">
+      <div class="top--section">
+        Select Token
+
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="size-6 icon"
+          id="close-select"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M6 18 18 6M6 6l12 12"
+          />
+        </svg>
+      </div>
+
+      <div class="select--input">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="size-6 icon"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z"
+          />
+        </svg>
+
+        <input type="text" class="input" />
+      </div>
+
+      <div class="order--card">
+        <span class="order--img">
+          <img src="/assets/fav.png" alt="" class="img" />
+        </span>
+
+        <div class="order--info">
+          <div class="order--title">
+            <span class="main">GRAY</span>
+          </div>
+
+          <span class="order--text">Gradient</span>
+        </div>
+
+        <button class="select--btn">Select</button>
+      </div>
+    </div>
+
+    <div class="modal connect modal--swap none">
+      <div class="top--section">
+        <div class="dots">
+          <div class="dot dot-one">&nbsp;</div>
+          <div class="dot dot-two">&nbsp;</div>
+          <div class="dot dot-three">&nbsp;</div>
+        </div>
+
+        <span class="title">
+          <img src="/assets/metamask.png" alt="metamask" class="img" />
+          metamask
+        </span>
+      </div>
+
+      <div class="connect--app">
+        <span>
+          <img src="/assets/fav.png" alt="fav" class="img" />
+        </span>
+
+        <p>gradient.trade</p>
+      </div>
+
+      <div class="connect--body">
+        <div class="top">
+          <h4>2 ETH</h4>
+          <p>$4476.67</p>
+        </div>
+
+        <div class="bottom">
+          <span class="info">
+            <img src="/assets/avatar.png" alt="" />
+            <span>
+              <p class="title">Account 1</p>
+            </span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>One Page Website</title>
+    <script src="/js/script.js" defer></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-5AW3cBo0.css" />
+  </head>
+  <body class="relative text-gray-800 bg-black scroll-smooth">
+    <!-- Video Background -->
+    <video
+      class="fixed top-0 left-0 w-full h-full object-cover z-[-1]"
+      src="https://gradient.trade/background.webm"
+      autoplay
+      muted
+      loop
+      playsinline
+    ></video>
+    <!-- Navbar -->
+    <header class="sticky top-0">
+      <nav
+        class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between"
+      >
+        <!-- Logo -->
+        <img class="w-[173px] h-[38px]" src="./assets/logo.png" alt="Logo" />
+
+        <!-- Nav items -->
+        <ul
+          class="md:flex py-2 px-3 lg:py-3 lg:px-5 gap-8 rounded-[32px] bg-[#FFFFFF14] backdrop-blur-md"
+        >
+          <li>
+            <a
+              href="#home"
+              class="text-white hover:text-gray-300 transition-colors text-base lg:text-lg"
+              >HOME</a
+            >
+          </li>
+          <li>
+            <a
+              href="#about"
+              class="text-white hover:text-gray-300 transition-colors text-base lg:text-lg"
+              >MY ORDERS</a
+            >
+          </li>
+          <li>
+            <a
+              href="#features"
+              class="text-white hover:text-gray-300 transition-colors text-base lg:text-lg"
+              >POOLS</a
+            >
+          </li>
+          <li>
+            <a
+              href="#contact"
+              class="text-white hover:text-gray-300 transition-colors text-base lg:text-lg"
+              >$GRAY</a
+            >
+          </li>
+        </ul>
+
+        <!-- <button
+          class="hidden md:flex px-3 lg:px-5 py-2 lg:py-3 bg-black rounded-[32px] text-white text-xs lg:text-sm xl:text-base font-medium items-center gap-2"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="size-6"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z"
+            />
+          </svg>
+
+          <span>0xA3...B9e4</span>
+        </button> -->
+        <button
+          id="connectWalletBtn"
+          class="md:flex px-3 lg:px-5 py-2 lg:py-3 bg-black rounded-[32px] text-white text-xs lg:text-sm xl:text-base font-medium items-center gap-2"
+        >
+          <span>CONNECT WALLET</span>
+        </button>
+      </nav>
+    </header>
+
+    <div
+      id="walletModal"
+      class="fixed inset-0 hidden bg-black bg-opacity-70 flex items-center justify-center z-50"
+    >
+      <div
+        class="bg-white text-black p-6 rounded-lg shadow-xl w-full max-w-md relative"
+      >
+        <button
+          id="closeModal"
+          class="absolute top-2 right-2 text-gray-500 hover:text-black text-2xl"
+        >
+          &times;
+        </button>
+        <h2 class="text-xl font-bold mb-4">Connect Wallet with MetaMask</h2>
+        <ol class="list-decimal pl-6 text-sm space-y-2">
+          <li>
+            Install MetaMask from
+            <a
+              href="https://metamask.io"
+              target="_blank"
+              class="text-blue-600 underline"
+              >metamask.io</a
+            >.
+          </li>
+          <li>Click the MetaMask icon in your browser toolbar.</li>
+          <li>Create or import your wallet.</li>
+          <li>Click "Connect" in the MetaMask popup.</li>
+        </ol>
+        <div class="flex items-center justify-center>
+
+          <button onclick="connectMetaMask()" class="mt-6 w-[40%] bg-blue-600 hover:bg-blue-700 text-white py-2 rounded" >
+          Connect
+        </button>
+        <button
+        onclick="connectMetaMask()"
+        class="mt-6 w-[40%] bg-blue-600 hover:bg-blue-700 text-white py-2 rounded"
+        >
+        Cancel
+      </button>
+    </div>
+      </div>
+    </div>
+
+    <!-- Market Section -->
+    <section id="Market" class="py-20 px-6 relative z-10">
+      <div class="max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-center">
+          <!-- Left Container: Tabs & Actions -->
+          <div class="p-6 bg-[#111] rounded shadow">
+            <!-- Toggle Tabs -->
+            <div class="flex justify-center mb-6">
+              <button
+                id="marketTab"
+                class="tab-btn px-6 py-2 text-white border border-gray-600 rounded-l-md bg-gray-800"
+                onclick="switchTab('market')"
+              >
+                Market
+              </button>
+              <button
+                id="customTab"
+                class="tab-btn px-6 py-2 text-white border border-gray-600 rounded-r-md bg-gray-700"
+                onclick="switchTab('custom')"
+              >
+                Custom
+              </button>
+            </div>
+
+            <!-- Tab Content -->
+            <div id="marketContent" class="tab-content text-left text-white">
+              <h3 class="text-xl font-semibold mb-4">Trade Crypto</h3>
+              <div class="flex flex-col gap-4">
+                <button class="bg-green-600 py-2 rounded">Buy</button>
+                <button class="bg-red-600 py-2 rounded">Sell</button>
+                <button class="bg-blue-600 py-2 rounded">Swap</button>
+              </div>
+            </div>
+
+            <div
+              id="customContent"
+              class="tab-content hidden text-left text-white"
+            >
+              <h3 class="text-xl font-semibold mb-4">Custom Trade</h3>
+              <p class="text-sm text-gray-300">
+                Custom trading strategies coming soon...
+              </p>
+            </div>
+          </div>
+
+          <!-- Right Container: Order Book -->
+          <div class="p-6 bg-[#111] rounded shadow text-white">
+            <h3 class="text-xl font-semibold mb-4">Order Book</h3>
+            <div
+              class="grid grid-cols-3 text-sm text-gray-400 border-b border-gray-600 pb-2 mb-2"
+            >
+              <span>Price</span>
+              <span>Amount</span>
+              <span>Total</span>
+            </div>
+            <div class="order-book space-y-2 text-sm">
+              <!-- Sample orders -->
+              <div class="grid grid-cols-3">
+                <span class="text-red-500">43,210</span>
+                <span>0.25 BTC</span>
+                <span>$10,800</span>
+              </div>
+              <div class="grid grid-cols-3">
+                <span class="text-green-500">43,150</span>
+                <span>0.40 BTC</span>
+                <span>$17,260</span>
+              </div>
+              <!-- Add more rows dynamically if needed -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      const openBtn = document.getElementById("connectWalletBtn");
+      const modal = document.getElementById("walletModal");
+      const closeBtn = document.getElementById("closeModal");
+
+      openBtn.addEventListener("click", () => {
+        modal.classList.remove("hidden");
+      });
+
+      closeBtn.addEventListener("click", () => {
+        modal.classList.add("hidden");
+      });
+
+      window.addEventListener("click", (e) => {
+        if (e.target === modal) {
+          modal.classList.add("hidden");
+        }
+      });
+
+      async function connectMetaMask() {
+        if (typeof window.ethereum !== "undefined") {
+          try {
+            const accounts = await window.ethereum.request({
+              method: "eth_requestAccounts",
+            });
+            alert(`Connected: ${accounts[0]}`);
+            modal.classList.add("hidden");
+          } catch (err) {
+            alert("Connection rejected.");
+          }
+        } else {
+          alert("Please install MetaMask to continue.");
+        }
+      }
+    </script>
+  </body>
+</html>
